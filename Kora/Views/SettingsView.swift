@@ -40,7 +40,7 @@ struct SettingsView: View {
                             .foregroundColor(.secondary)
                     }
 
-                    Link(destination: URL(string: "https://devinteager.github.io/Kora/privacy.html")!) {
+                    Link(destination: URL(string: "https://devinteager-star.github.io/Kora/privacy.html")!) {
                         HStack {
                             Label("Privacy Policy", systemImage: "hand.raised")
                             Spacer()
@@ -50,7 +50,7 @@ struct SettingsView: View {
                         }
                     }
 
-                    Link(destination: URL(string: "https://devinteager.github.io/Kora/terms.html")!) {
+                    Link(destination: URL(string: "https://devinteager-star.github.io/Kora/terms.html")!) {
                         HStack {
                             Label("Terms of Service", systemImage: "doc.text")
                             Spacer()
